@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Harbour Hotel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- css_link -->
+  <link rel="stylesheet" href="home.css">
+  <style>
+    .hero-section {
+      min-height: 70vh;
+      background-color: #2b2b2b;
+      /* dark background */
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero-title {
+      color: #e6dcc8;
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      color: #ffffff;
+      font-size: 2rem;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    .hero-text {
+      color: #cfcfcf;
+      margin-top: 15px;
+      font-size: 1rem;
+    }
+
+    .btn-custom {
+      background-color: #b79c5c;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-top: 30px;
+    }
+
+    .btn-custom:hover {
+      background-color: #a88b4f;
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.3rem;
+      }
+
+      .hero-subtitle {
+        font-size: 1.6rem;
+      }
+    }
+
+    /* card  */
+    .hotel-section {
+      padding: 60px 0;
+    }
+
+    .hotel-card {
+      background-color: #ffffff;
+      padding: 40px;
+    }
+
+    .hotel-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hotel-text {
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .hotel-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+      .hotel-card {
+        padding: 25px;
+      }
+
+      .hotel-title {
+        font-size: 1.8rem;
+        text-align: center;
+      }
+
+      .hotel-text {
+        text-align: center;
+      }
+    }
+
+    .img-box{
+      height:100%;
+      overflow:hidden;
+      border-radius:8px;
+    }
+    .img-box img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+    .small-img{
+      height:50%;
+    }
+
+    .bergen-section{
+      background-color:#e6dcc6;
+      padding:80px 15px;
+      text-align:center;
+    }
+    .bergen-section h1{
+      font-weight:700;
+      color:#222;
+    }
+    .bergen-section p{
+      max-width:750px;
+      margin:20px auto 40px;
+      color:#333;
+      font-size:1.1rem;
+    }
+    .btn-bergen{
+      background:#c1a464;
+      color:#fff;
+      padding:14px 32px;
+      font-size:1.05rem;
+      border-radius:6px;
+      text-decoration:none;
+    }
+    .btn-bergen:hover{
+      background:#b19555;
+      color:#fff;
+    }
+
+     .place-card img{
+      width:100%;
+      height:240px;
+      object-fit:cover;
+      border-radius:6px;
+    }
+    .place-card h5{
+      font-weight:700;
+      margin-top:15px;
+    }
+    .distance{
+      font-size:0.9rem;
+      color:#b59a5b;
+      margin-bottom:10px;
+    }
+    .place-card p{
+      font-size:0.95rem;
+      color:#555;
+    }
+    .read-link{
+      color:#b59a5b;
+      font-weight:600;
+      text-decoration:none;
+    }
+    .read-link:hover{
+      text-decoration:underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/logo_bhh_sort.png" height="60px" alt="">
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse " id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item m-2"><a class="nav-link fs-5 fw-bold " href="home.html">Home</a></li>
+          <li class="nav-item m-2"><a class="nav-link fs-5 fw-bold" href="hotel.html">The hotel</a></li>
+          <li class="nav-item m-2"><a class="nav-link fs-5 fw-bold" href="our_room.html">Our rooms</a></li>
+          <li class="nav-item m-2"><a class="nav-link fs-5 fw-bold" href="food_drink.html">Food & drink</a></li>
+          <li class="nav-item m-2"><a class="nav-link fs-5 fw-bold" href="contact.html">Contact</a></li>
+          <li class="nav-item m-2 ms-lg-3">
+            <a class="btn btn-gold px-4" href="#">Booking</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  </div>
+  <section class="hero-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <h1 class="hero-title">The hotel</h1>
+          <h2 class="hero-subtitle">Boutique hotel</h2>
+
+          <p class="hero-text">
+            A unique hotel experience in the heart of Bergen.
+          </p>
+
+          <a href="#" class="btn btn-custom">
+            Book your room
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- card_ -->
+  <div style="background-color: #f3efe5;">
+    <section class="hotel-section" style="background-color: #f3efe5; ">
+      <div class="container">
+        <div class="hotel-card">
+          <div class="row align-items-center g-4">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-lg-6">
+              <h2 class="hotel-title text-center">The extra mile</h2>
+              <p class="hotel-text">
+                Our focus is on delivering that little extra that makes your stay with us memorable. Our guests can enjoy free admission to the Vikinghallen fitness center as well as excellent discounts on selected restaurants and bars in Bergen. Inquire in the lobby for more information.
+
+
+              </p>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="col-lg-6">
+              <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/bergen-harbour-hotel-900x700.jpg"
+                alt="Hotel building" class="hotel-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- second_card -->
+      <div style="background-color: #f3efe5;">
+        <section class="hotel-section" style="background-color: #f3efe5; ">
+          <div class="container">
+            <div class="hotel-card">
+              <div class="row align-items-center g-4">
+                <!-- left IMAGE -->
+
+                <div class="col-lg-6">
+                  <img
+                    src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/Bergen-Harbour-lobby-interior-details-scaled-1-900x700.jpg"
+                    alt="Hotel building" class="hotel-img">
+                </div>
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                  <h2 class="hotel-title text-center">Boutique hotel</h2>
+                  <p class="hotel-text ">
+                    Our wish is to offer you a unique and more personal hotel experience.
+                    We want you to feel at home when you're staying at our hotel – that
+                    means we go the extra mile to ensure your needs and wants are fulfilled.
+                    If you need anything, we stand ready to assist.
+                  </p>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="container mt-4">
+              <div class="hotel-card">
+                <div class="row align-items-center g-4">
+
+                  <!-- LEFT CONTENT -->
+                  <div class="col-lg-6">
+                    <h2 class="hotel-title text-center">Transport and parking</h2>
+                    <p class="hotel-text">
+                      The airport express coach – and most other buses in Bergen – have stops by Bryggen, no more than a
+                      couple of minutes walk from the hotel. Just around the corner you will also find Rosenkrants
+                      parking garage. If you prefer vertical travel to horizontal, there’s always the Fløyen Funicular
+                      just down the street.
+                    </p>
+                  </div>
+
+                  <!-- RIGHT IMAGE -->
+                  <div class="col-lg-6">
+                    <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/plassering-900x700.jpg"
+                      alt="Hotel building" class="hotel-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- end_Sec -->
+</section>
+    <div class="container py-5">
+  <div class="row g-3">
+
+    <!-- Left Large Image -->
+    <div class="col-lg-8 col-md-12">
+      <div class="img-box" style="height:100%;">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/Bergen-Harbour-breakfast-area-3-600x600.png" alt="">
+      </div>
+    </div>
+
+    <!-- Right Side Images -->
+    <div class="col-lg-4 col-md-12">
+      <div class="row ">
+        <div class="col-12">
+          <div class="img-box ">
+            <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/Bergen-Harbour-interior-details-600x600.png" alt="">
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="img-box ">
+            <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/superior-twin-2-600x600.png" alt="">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<section class="bergen-section">
+  <div class="container">
+
+    <h1 class="display-5 mb-3">What's on in Bergen?</h1>
+
+    <p>
+      There's always something happening in an official
+      <em>World Heritage City</em> and <em>European City of Culture</em>
+      such as Bergen. VisitBergen has all the highlights and events worth
+      checking out in their event calendar.
+    </p>
+
+    <a href="#" class="btn btn-bergen">
+      See what's happening in Bergen
+      <span class="ms-2">&rsaquo;</span>
+    </a>
+
+  </div>
+</section>
+
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/floyen-500x400.jpg" alt="">
+        <h5>Fløibanen</h5>
+        <div class="distance">🚶 100m</div>
+        <p>
+          A visit to mount Fløyen to enjoy the fantastic views is all but mandatory when visiting Bergen.
+          Just around the corner from the hotel lobby you'll find the winding roads leading up to Norway’s
+          most famous mountaintop. If you don't care to work up a sweat, you can also ride the Fløibanen
+          funicular which takes you to the top in just 5 minutes.
+        </p>
+        <a href="#" class="read-link">Buy ticket &rsaquo;</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/bryggen-500x400.jpg" alt="">
+        <h5>Bryggen</h5>
+        <div class="distance">🚶 150m</div>
+        <p>
+          Bryggen – literally “the dock” – is one of Norway’s seven UNESCO World Cultural Heritage sites and,
+          like mount Fløyen, is considered a mandatory stop for anyone visiting Bergen. Take a leisurely
+          stroll through the venerable wooden alleyways and visit the art galleries and quaint cafes –
+          perfect for a relaxing afternoon.
+        </p>
+        <a href="#" class="read-link">Read more at visitbergen.com &rsaquo;</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/fisketorget-500x400.jpg" alt="">
+        <h5>The Fish Market</h5>
+        <div class="distance">🚶 200m</div>
+        <p>
+          The charming Fish Market in Bergen has been both a social and commercial hub for the inhabitants
+          of Bergen ever since it was first established in the 1200s. Those deciding to go for a stroll
+          between the colourful stalls and crying hawkers will find mainly fresh seafood, but also
+          vegetables, fast food and restaurants.
+        </p>
+        <a href="#" class="read-link">Read more at visitbergen.com &rsaquo;</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/akvariet-500x400.jpg" alt="">
+        <h5>Fløibanen</h5>
+        <div class="distance">🚶 100m</div>
+        <p>
+          A visit to mount Fløyen to enjoy the fantastic views is all but mandatory when visiting Bergen.
+          Just around the corner from the hotel lobby you'll find the winding roads leading up to Norway’s
+          most famous mountaintop. If you don't care to work up a sweat, you can also ride the Fløibanen
+          funicular which takes you to the top in just 5 minutes.
+        </p>
+        <a href="#" class="read-link">Buy ticket &rsaquo;</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/gamle-bergen-500x400.jpg" alt="">
+        <h5>Bryggen</h5>
+        <div class="distance">🚶 150m</div>
+        <p>
+          Bryggen – literally “the dock” – is one of Norway’s seven UNESCO World Cultural Heritage sites and,
+          like mount Fløyen, is considered a mandatory stop for anyone visiting Bergen. Take a leisurely
+          stroll through the venerable wooden alleyways and visit the art galleries and quaint cafes –
+          perfect for a relaxing afternoon.
+        </p>
+        <a href="#" class="read-link">Read more at visitbergen.com &rsaquo;</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="place-card">
+        <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/ulriken-500x400.jpg" alt="">
+        <h5>The Fish Market</h5>
+        <div class="distance">🚶 200m</div>
+        <p>
+          The charming Fish Market in Bergen has been both a social and commercial hub for the inhabitants
+          of Bergen ever since it was first established in the 1200s. Those deciding to go for a stroll
+          between the colourful stalls and crying hawkers will find mainly fresh seafood, but also
+          vegetables, fast food and restaurants.
+        </p>
+        <a href="#" class="read-link">Read more at visitbergen.com &rsaquo;</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="row align-items-start gy-4">
+
+      <!-- Brand -->
+      <div class="col-lg-4">
+        <div class="brand-box mb-4">
+         <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/logo_bhh_hvit.png" height="50px" alt="">
+        </div>
+
+        <div class="mt-4 ">
+          <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/07/greenkey_rgb-238x300.jpg" alt="" height="50px">
+          <span class="mb-1 ms-2">WorldHotels</span><br>
+          <span class="mb-0" style="margin-left: 50px; border-top: 1px solid white;"> CRAFTED</span>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-3">
+        <h5>Contact us</h5>
+        <p class="mb-1">+47 55 30 09 10</p>
+        <a href="#">Email</a><br>
+        <a href="#">Contact form</a>
+      </div>
+
+      <!-- Address -->
+      <div class="col-lg-3">
+        <h5>Visit us</h5>
+        <p class="mb-0">
+          Bergen Harbour Hotel<br>
+          Finnegårdsgaten 6,<br>
+          Bergen – <strong>NORWAY</strong>
+        </p>
+      </div>
+
+      <!-- Social -->
+      <div class="col-lg-2 text-lg-end social">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom d-flex justify-content-between flex-wrap mt-4">
+      <div class="text-white">
+        © 2025 BERGEN HARBOUR HOTEL / DESIGN AND DEVELOPMENT BY AGB.
+      </div>
+      <div>
+        <a href="#">PRIVACY POLICY</a>
+      </div>
+    </div>
+  </div>
+</footer>
+      <!-- end_footer -->
+      <section class="group-section">
+        <div class="container-fluid">
+          <p class="group-title">A PART OF BERGEN HARBOUR GROUP:</p>
+
+          <div class="row justify-content-center align-items-center g-4 brand-logos">
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/belgio-logo-1.png" alt="Belgio">
+            </div>
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img
+                src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/logo-harbour-brygge-selskapslokaler-300x65.png"
+                alt="Harbour">
+            </div>
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/scruffy-murphys-1.jpg"
+                alt="Scruffy Murphys">
+            </div>
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img
+                src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/14502708_1370891499642169_8049394291120556261_n.png"
+                alt="Michielsen">
+            </div>
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img src="https://bergenharbourhotel.no/wp-content/uploads/2024/01/porto-13-logo.png" alt="Porto 13">
+            </div>
+
+            <div class="col-6 col-md-4 col-lg text-center">
+              <img
+                src="https://bergenharbourhotel.no/wp-content/uploads/2025/06/HarbourBistro_logo_blue_transparent-300x211.png"
+                alt="Harbour Bistro">
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Bootstrap JS -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
